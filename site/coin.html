@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coins on Violet Launchpad</title>
+<meta name="description" content="Coins launched on Violet: price, opening-window report, buyback and trading.">
+<link rel="canonical" href="https://violetlaunchpad.xyz/coin">
+<meta property="og:url" content="https://violetlaunchpad.xyz/coin">
+<meta property="og:site_name" content="Violet Launchpad">
+<meta name="theme-color" content="#07060b">
+<meta property="og:title" content="Coins on Violet Launchpad">
+<meta property="og:description" content="Coins launched on Violet: price, opening-window report, buyback and trading.">
+<meta property="og:image" content="https://violetlaunchpad.xyz/assets/og.jpg">
+<meta name="twitter:site" content="@violetlaunchpad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://violetlaunchpad.xyz/assets/og.jpg">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <i class="progress" aria-hidden="true"></i>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.png" alt="">Violet<em>Launchpad</em></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Main">
+      <a href="/board">Board</a>
+      <a href="/launch">Launch</a>
+      <a href="/#engine">Engine</a>
+      <a href="/#status">Status</a>
+      <a class="xlink" href="https://x.com/violetlaunchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on X"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+      <a class="xlink" href="https://github.com/VioletLaunchpad/violet-launchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>GitHub</span></a>
+    </nav>
+    <a class="btn primary sm" href="/launch">Launch a token</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow rise" id="eyebrow">Coins</span>
+      <h1 class="rise d1" id="title">Launched on Violet.</h1>
+      <p class="sub rise d2" id="lead">Every coin here was created by the launchpad contract, with its whole supply locked in its pool.</p>
+    </div>
+  </section>
+  <section style="padding:0 0 120px">
+    <div class="wrap">
+      <div id="off" class="card empty" hidden>The contracts are not deployed yet, so there are no coins to show. The <a href="/launch">composer</a> shows what a launch will set.</div>
+
+      <div id="list" hidden>
+        <div class="card" style="padding:0;overflow:auto">
+          <table class="board"><thead><tr><th>Coin</th><th>Price</th><th>FDV</th><th>Opening tax</th><th>Waiting to burn</th><th>Age</th></tr></thead><tbody id="coins"></tbody></table>
+        </div>
+      </div>
+
+      <div id="one" class="coinpage" hidden>
+        <div class="col">
+          <div class="card stats">
+            <div><span>Price</span><b id="price">—</b></div>
+            <div><span>FDV</span><b id="fdv">—</b></div>
+            <div><span>Opening tax on buys</span><b id="tax">—</b></div>
+            <div><span>Waiting to burn</span><b id="pot">—</b></div>
+            <div><span>Burned so far</span><b id="burned">—</b></div>
+            <div><span>Creator</span><b id="creator">—</b></div>
+          </div>
+
+          <div class="card rep">
+            <header><div class="ico"><img src="/assets/mark.png" alt=""></div><div><b>Launch report</b><span id="repsub">the first ten seconds</span></div><span class="tag" id="reptag">open</span></header>
+            <div class="grid4">
+              <div><span>Window buyers</span><b id="rb">0</b></div>
+              <div><span>Supply taken</span><b id="rs">0%</b></div>
+              <div><span>Tax paid</span><b id="rt">0</b></div>
+              <div><span>Creator buy</span><b id="rc">none</b></div>
+            </div>
+            <table><thead><tr><th>Wallet</th><th>Bought at</th><th>Paid</th><th>Tax</th><th>Supply</th></tr></thead><tbody id="rrows"></tbody></table>
+          </div>
+          <p class="note">Read from the contract's own Trade events. Wallets funded from the same source are not grouped yet.</p>
+
+          <div class="card rep">
+            <header><div><b>All trades</b><span id="tcount">—</span></div></header>
+            <table><thead><tr><th>Wallet</th><th>Side</th><th>ETH</th><th>Coins</th><th>Fee + tax</th></tr></thead><tbody id="trows"></tbody></table>
+          </div>
+        </div>
+
+        <aside class="col side">
+          <div class="card trade">
+            <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-side="buy">Buy</button><button role="tab" aria-selected="false" data-side="sell">Sell</button></div>
+            <label class="amt"><span id="amtl">You pay (ETH)</span><input class="field mono" id="amt" inputmode="decimal" placeholder="0.0" autocomplete="off"></label>
+            <div class="quick" id="quick"></div>
+            <div class="kv">
+              <div>You receive about<b id="est">—</b></div>
+              <div>Fee and tax<b id="cost">—</b></div>
+              <div>Your balance<b id="bal">—</b></div>
+            </div>
+            <button class="btn primary" id="go" type="button">Buy</button>
+          </div>
+
+          <div class="card actions">
+            <div class="kv">
+              <div>Liquidity<b>Locked in the pool</b></div>
+              <div>Creator fee route<b id="route">—</b></div>
+              <div>Creator buy lock<b id="lockinfo">—</b></div>
+              <div>Your fees to withdraw<b id="owed">—</b></div>
+            </div>
+            <button class="btn" id="burn" type="button" hidden>Run the buyback and burn</button>
+            <button class="btn" id="withdraw" type="button" hidden>Withdraw my fees</button>
+            <button class="btn" id="unlock" type="button" hidden>Take my unlocked coins</button>
+          </div>
+
+          <div class="card actions" id="stakecard" hidden>
+            <b class="h">Stake VIOLET</b>
+            <div class="kv">
+              <div>Staked by you<b id="sk">—</b></div>
+              <div>ETH you earned<b id="se">—</b></div>
+              <div>Waiting for stakers<b id="sp">—</b></div>
+              <div>Waiting for the VIOLET buyback<b id="vp">—</b></div>
+            </div>
+            <div class="row2"><button class="btn" id="stake" type="button">Stake all</button><button class="btn" id="unstake" type="button">Unstake all</button></div>
+            <div class="row2"><button class="btn" id="claim" type="button">Claim ETH</button><button class="btn" id="dist" type="button">Distribute</button></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.png" alt="">Violet<em>Launchpad</em></a>
+    <nav aria-label="Footer"><a href="/board">Board</a><a href="/launch">Launch</a><a href="/#engine">Engine</a><a href="/#status">Status</a><a class="xlink" href="https://x.com/violetlaunchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on X"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@violetlaunchpad</span></a><a class="xlink" href="https://github.com/VioletLaunchpad/violet-launchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>GitHub</span></a></nav>
+    <p>Violet Launchpad is pre-launch software. Nothing on this site is an offer or financial advice. Market data on the board comes from GeckoTerminal and describes Ink markets in general, not Violet launches.</p>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
+<script src="/chain.js" defer></script>
+<script src="/coin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Violet Launchpad — launch in the open, on Ink</title>
+<meta name="description" content="Violet is a token launchpad for Ink. One transaction, liquidity locked for good, and a public report of who bought the first ten seconds.">
+<link rel="canonical" href="https://violetlaunchpad.xyz">
+<meta property="og:url" content="https://violetlaunchpad.xyz">
+<meta property="og:site_name" content="Violet Launchpad">
+<meta name="theme-color" content="#07060b">
+<meta property="og:title" content="Violet Launchpad — launch in the open, on Ink">
+<meta property="og:description" content="One transaction, liquidity locked for good, and a public report of who bought the first ten seconds.">
+<meta property="og:image" content="https://violetlaunchpad.xyz/assets/og.jpg">
+<meta name="twitter:site" content="@violetlaunchpad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://violetlaunchpad.xyz/assets/og.jpg">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/star.webp">
+<link rel="preload" as="image" href="/assets/chrome.webp">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="intro" aria-hidden="true"><img src="/assets/mark.png" alt=""></div>
+
+<header class="nav">
+  <i class="progress" aria-hidden="true"></i>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.png" alt="">Violet<em>Launchpad</em></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Main">
+      <a href="/board">Board</a>
+      <a href="/launch">Launch</a>
+      <a href="/#engine">Engine</a>
+      <a href="/#status">Status</a>
+      <a class="xlink" href="https://x.com/violetlaunchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on X"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+      <a class="xlink" href="https://github.com/VioletLaunchpad/violet-launchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>GitHub</span></a>
+    </nav>
+    <a class="btn primary sm" href="/launch">Launch a token</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img class="poster" src="/assets/chrome.webp" alt="">
+      <canvas data-src="/assets/chrome.webp" data-star="/assets/star.webp"></canvas>
+    </div>
+    <div class="wrap">
+      <div>
+        <span class="chip rise"><i></i>Pre-launch · contracts built, not deployed</span>
+        <h1>
+          <span class="line"><span>Launch</span></span>
+          <span class="line"><span>in the <em>open.</em></span></span>
+        </h1>
+        <p class="lede rise d1">Violet Launchpad is built for Ink. A token goes live in one transaction, its liquidity is locked for good, and the first ten seconds of buying are published for everyone to read.</p>
+        <div class="cta rise d2">
+          <a class="btn primary" href="#how">See how it works
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></a>
+          <a class="btn" href="/board">Open the Ink board</a>
+        </div>
+        <div class="facts rise d3">
+          <span>Chain <b>Ink · 57073</b></span>
+          <span>Market <b>Uniswap v4 pool</b></span>
+          <span>Liquidity <b>Locked, no withdraw</b></span>
+        </div>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="tilt">
+          <div class="ring"></div>
+          <div class="ring b"></div>
+          <div class="float">
+            <img class="star" src="/assets/star-a.webp" alt="" width="1400" height="1400">
+            <div class="glint"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span class="scrollcue" aria-hidden="true"></span>
+  </section>
+
+  <div class="tape" aria-label="Live Ink markets">
+    <span class="label">Ink right now</span>
+    <div class="run"></div>
+  </div>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">How a launch works</span>
+        <h2>Three things happen, and all three are on the record.</h2>
+      </div>
+      <div class="steps">
+        <article class="card step reveal">
+          <span class="n">01</span>
+          <div class="art glass"><img src="/assets/step-tx.webp" alt="" width="720" height="720" loading="lazy"></div>
+          <h3>One transaction</h3>
+          <p>The token is created, its Uniswap v4 pool opens, and the whole supply goes in as liquidity. There is no curve to graduate from and nothing for the creator to pull later.</p>
+        </article>
+        <article class="card step reveal" style="--d:.1s">
+          <span class="n">02</span>
+          <div class="art glass"><img src="/assets/step-bloom.webp" alt="" width="720" height="720" loading="lazy"></div>
+          <h3>The bloom window</h3>
+          <p>For the first ten seconds, buys carry a tax that starts at 90% and falls to zero. Whatever it collects buys that coin back and burns it. Sniping the open stops paying.</p>
+        </article>
+        <article class="card step reveal" style="--d:.2s">
+          <span class="n">03</span>
+          <div class="art glass"><img src="/assets/step-ledger.webp" alt="" width="720" height="720" loading="lazy"></div>
+          <h3>The open ledger</h3>
+          <p>Every coin page carries its launch report: who bought inside the window, how much, which wallets were funded from the same place, and what the creator took.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="engine">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">The engine</span>
+        <h2>Stakers are paid in ETH, from trading that already happened.</h2>
+        <p class="sub">Each swap pays a 1% fee in the pair asset, never in the coin. The fee is split four ways. Move the slider to see what a coin's volume sends where.</p>
+      </div>
+      <div class="engine">
+        <div class="card reveal">
+          <h3>Where 1% of every swap goes</h3>
+          <div class="split">
+            <div class="row"><div class="k">Creator<small>Claimable by the wallet that launched</small></div><div class="v"><span data-amt="creator">—</span><small>50%</small></div><div class="bar"><i style="--w:50%"></i></div></div>
+            <div class="row"><div class="k">VIOLET stakers<small>Paid in ETH as fees arrive, by share of the stake</small></div><div class="v"><span data-amt="holders">—</span><small>25%</small></div><div class="bar"><i style="--w:25%"></i></div></div>
+            <div class="row"><div class="k">Buyback and burn<small>Buys VIOLET on the open market and burns it</small></div><div class="v"><span data-amt="burn">—</span><small>15%</small></div><div class="bar"><i style="--w:15%"></i></div></div>
+            <div class="row"><div class="k">Protocol<small>Runs the keepers, indexer and site</small></div><div class="v"><span data-amt="protocol">—</span><small>10%</small></div><div class="bar"><i style="--w:10%"></i></div></div>
+          </div>
+          <div class="vol">
+            <label for="vol"><span>Coin trading volume</span><b id="volv">—</b></label>
+            <input type="range" id="vol" min="0" max="12" step="1" value="5">
+            <label><span>Fee collected at 1%</span><b id="feev">—</b></label>
+          </div>
+          <p class="note">Planned parameters. The final split is fixed when the contracts are deployed and will be readable on chain.</p>
+        </div>
+
+        <div class="card bloom-big reveal" style="--d:.1s" id="bloom">
+          <h3>The bloom window, second by second</h3>
+          <p>The tax only applies to buys, only for ten seconds, and none of it goes to Violet or to the creator.</p>
+          <svg viewBox="0 0 500 230" role="img" aria-label="Launch tax falling from 90 percent to zero over ten seconds">
+            <defs><linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".42"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient></defs>
+            <line class="grid" x1="44" y1="43" x2="484" y2="43"/><line class="grid" x1="44" y1="119.5" x2="484" y2="119.5"/><line class="grid" x1="44" y1="196" x2="484" y2="196"/>
+            <text class="axis" x="36" y="47" text-anchor="end">90%</text><text class="axis" x="36" y="123" text-anchor="end">45%</text><text class="axis" x="36" y="200" text-anchor="end">0%</text>
+            <text class="axis" x="44" y="218">0s</text><text class="axis" x="264" y="218" text-anchor="middle">5s</text><text class="axis" x="484" y="218" text-anchor="end">10s</text>
+            <path d="M44 43 L484 196 L44 196 Z" fill="url(#bg2)"/>
+            <path d="M44 43 L484 196" fill="none" stroke="#b9a1ff" stroke-width="2" stroke-linecap="round"/>
+            <circle id="bloomdot" class="dot" cx="44" cy="43" r="5.5"/>
+          </svg>
+          <div class="readout">
+            <div><span>Time since open</span><b id="bloomsec">0.0s</b></div>
+            <div><span>Tax on a buy</span><b id="bloomtax">90%</b></div>
+          </div>
+          <button class="btn sm replay" id="bloomreplay" type="button">Replay</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="report">
+    <div class="wrap">
+      <div class="report">
+        <div class="reveal">
+          <span class="eyebrow">The launch report</span>
+          <h2>You should not need a tool to see who got in first.</h2>
+          <p class="sub">On most launchpads the first block is where a launch is decided, and it is the one part nobody shows. Violet prints it on the coin page.</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8.5"/><path d="m7.4 11.3 2.4 2.4 4.8-5"/></svg><span><b>Window buyers.</b> Every wallet that bought in the first ten seconds, with the share of supply it took.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8.5"/><path d="m7.4 11.3 2.4 2.4 4.8-5"/></svg><span><b>Tax paid.</b> What each of those buys paid into the buyback, and how much of the coin it has burned.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8.5"/><path d="m7.4 11.3 2.4 2.4 4.8-5"/></svg><span><b>Creator buy.</b> Capped at 2.5% of supply by the contract, made inside the launch transaction, and shown with its lock.</span></li>
+          </ul>
+        </div>
+        <div class="card rep reveal" style="--d:.12s">
+          <header>
+            <div class="ico"><img src="/assets/mark.png" alt=""></div>
+            <div><b>Sample report</b><span>layout preview · not a real launch</span></div>
+            <span class="tag">Example</span>
+          </header>
+          <div class="grid4">
+            <div><span>Window buyers</span><b data-count="4">4</b></div>
+            <div><span>Supply taken</span><b data-count="6.8" data-dec="1" data-suffix="%">6.8%</b></div>
+            <div><span>Tax paid</span><b data-count="0.41" data-dec="2" data-suffix=" ETH">0.41 ETH</b></div>
+            <div><span>Creator buy</span><b data-count="2.5" data-dec="1" data-suffix="%">2.5%</b></div>
+          </div>
+          <table>
+            <thead><tr><th>Wallet</th><th>Bought at</th><th>Tax</th><th>Supply</th></tr></thead>
+            <tbody>
+              <tr><td>0x71c4…9a02 <span class="pill dev">creator</span></td><td>+0s</td><td>none</td><td>2.50%</td></tr>
+              <tr><td>0x3be0…51fd</td><td>+1s</td><td>81%</td><td>1.20%</td></tr>
+              <tr><td>0xa92d…07c3</td><td>+1s</td><td>81%</td><td>0.90%</td></tr>
+              <tr><td>0x05f7…e1b8</td><td>+4s</td><td>54%</td><td>1.30%</td></tr>
+              <tr><td>0xd410…6c2e</td><td>+7s</td><td>27%</td><td>0.90%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="ink">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Built for Ink</span>
+        <h2>Made around how Ink already trades.</h2>
+      </div>
+      <div class="bento">
+        <article class="card w3 reveal"><div class="big">v4</div><h3>Uniswap v4 from the first block</h3><p>Ink's launch volume moved to instant v4 pools. Violet launches straight into one, with the fee logic living in the pool's hook instead of a side contract.</p></article>
+        <article class="card w3 reveal" style="--d:.08s"><div class="big">ETH</div><h3>Fees in the pair asset</h3><p>Fees are taken in ETH, so creators and holders are paid in something they can use, and the coin is never sold to fund its own rewards.</p></article>
+        <article class="card reveal"><h3>No withdraw function</h3><p>The liquidity position is created by the launch contract and has no path back out, for the creator or for Violet.</p></article>
+        <article class="card reveal" style="--d:.08s"><h3>Readable parameters</h3><p>Fee, split and window length are constants in the contract. Nobody can change them for a coin after it launches, or before.</p></article>
+        <article class="card reveal" style="--d:.16s"><h3>More pairs later</h3><p>ETH first. USDG and tokenized-stock pairs follow once the ETH path has been running in the open.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="status">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Status</span>
+        <h2>What exists today, and what does not.</h2>
+      </div>
+      <div class="status">
+        <article class="card reveal"><span class="state done"><i></i>Live</span><h3>Site and Ink board</h3><p>This site, and a board that reads live Ink markets.</p></article>
+        <article class="card reveal" style="--d:.07s"><span class="state now"><i></i>Built, not deployed</span><h3>Launch contracts</h3><p>Launchpad, pool hook and staking vault. 107 checks pass against Uniswap v4 on a local chain. Not on Ink yet.</p></article>
+        <article class="card reveal" style="--d:.14s"><span class="state"><i></i>Not started</span><h3>Outside review</h3><p>The contracts will be published and reviewed before any launch opens.</p></article>
+        <article class="card reveal" style="--d:.21s" id="tokCard"><span class="state"><i></i>Not launched</span><h3>VIOLET token</h3><p>There is no VIOLET token and no contract address yet.</p></article>
+      </div>
+      <p class="warn reveal" id="tokWarn"><b>No token has been launched.</b> Any contract address presented as VIOLET today is not from this project. When there is one, it will be posted here first.</p>
+      <div class="tokbox reveal" id="tokBox" hidden>
+        <div class="tokhead">
+          <div><span class="eyebrow">Contract address</span><div class="tokca"><code id="tokCa"></code><button class="btn sm" id="tokCopy" type="button">Copy</button><a class="btn sm" id="tokScan" target="_blank" rel="noopener noreferrer">Explorer</a></div><p class="toknote" id="tokNote"></p></div>
+          <div class="toktotals" id="tokTotals"></div>
+        </div>
+        <div class="tablewrap" id="tokWrap" hidden><table class="toktable"><thead><tr><th>When</th><th>Action</th><th class="num">Coins</th><th class="num">ETH</th><th class="num">Transaction</th></tr></thead><tbody id="tokRows"></tbody></table></div>
+        <p class="toknote" id="tokEmpty" hidden>No buyback, dev buy or burn has been recorded yet. Each one is listed here only after its receipt has been read from the chain.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap reveal">
+      <div class="finale" aria-hidden="true"><i></i><img src="/assets/star-a.webp" alt="" width="1200" height="1200" loading="lazy"></div>
+      <h2>See the launch flow before it opens.</h2>
+      <p class="sub">The composer is ready to try. It shows exactly what a launch would set, and what each setting sends where.</p>
+      <div class="cta">
+        <a class="btn primary" href="/launch">Try the composer</a>
+        <a class="btn" href="/board">Open the Ink board</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.png" alt="">Violet<em>Launchpad</em></a>
+    <nav aria-label="Footer"><a href="/board">Board</a><a href="/launch">Launch</a><a href="/#engine">Engine</a><a href="/#status">Status</a><a class="xlink" href="https://x.com/violetlaunchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on X"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@violetlaunchpad</span></a><a class="xlink" href="https://github.com/VioletLaunchpad/violet-launchpad" target="_blank" rel="noopener noreferrer" aria-label="Violet Launchpad on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>GitHub</span></a></nav>
+    <p>Violet Launchpad is pre-launch software. Nothing on this site is an offer or financial advice. Market data on the board comes from GeckoTerminal and describes Ink markets in general, not Violet launches.</p>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
+<script src="/token.js" defer></script>
+</body>
+</html>
