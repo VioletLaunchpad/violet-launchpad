@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Owner panel — Violet Launchpad</title>
+<meta name="theme-color" content="#07060b">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="__OWNER__/owner.css">
+</head>
+<body class="own">
+<header class="nav stuck">
+  <div class="wrap">
+    <a class="brand" href="/" target="_blank" rel="noopener noreferrer"><img src="/assets/mark.png" alt="">Violet<em>Launchpad</em></a>
+    <div class="me"><span class="who mono" id="who" hidden></span><button class="btn sm" id="signOut" type="button" hidden>Sign out</button></div>
+  </div>
+</header>
+
+<main class="wrap own-main">
+<section id="gate">
+  <span class="eyebrow">Owner panel</span>
+  <h1>Connect the owner wallet.</h1>
+  <p class="sub" id="gateTxt">Connect the owner wallet and sign one message. Signing is free and sends nothing.</p>
+  <div class="go" id="gateGo"><button class="btn primary" id="connect" type="button">Connect wallet</button></div>
+  <div class="go" id="testPick" hidden></div>
+  <p class="msg" id="gateMsg" role="status"></p>
+  <p class="fine" id="gateNote">Your wallet signs every transaction itself. This server never holds a key.</p>
+</section>
+
+<div id="app" hidden>
+  <span class="eyebrow">Owner panel</span>
+  <h1>Post the address, buy back, buy, burn.</h1>
+  <p class="sub">Every action opens your wallet to confirm. Nothing is shown on the site until its receipt has been read from the chain.</p>
+  <p class="msg" id="topMsg" role="status"></p>
+
+  <div class="tiles">
+    <div><span>Contract address on the site</span><b id="sCa">Not posted</b></div>
+    <div><span>Burned so far</span><b id="sBurned">0</b></div>
+    <div><span>Buybacks</span><b id="sBuys">0</b></div>
+    <div><span>Dev buys</span><b id="sDev">0</b></div>
+    <div><span>ETH price on Ink</span><b id="sEth">–</b></div>
+  </div>
+
+  <div class="grid">
+    <section class="card wide" aria-labelledby="h1c">
+      <div class="hd"><h2 id="h1c"><i>1</i>Post the contract address</h2><span class="pill" id="caState">Not posted yet</span></div>
+      <p class="say">Paste the coin's contract address. It is read from the chain first: it has to be a token contract there. Saving shows it on the home page with a copy button. Saving an empty field takes it off the site again.</p>
+      <form id="caForm" class="row" autocomplete="off"><label for="ca" class="sr">Contract address</label><input id="ca" name="ca" placeholder="0x… contract address" spellcheck="false" autocomplete="off"><button class="btn primary" id="caSave">Save and post</button></form>
+      <p class="msg" id="caMsg" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="h2c">
+      <div class="hd"><h2 id="h2c"><i>2</i>Buy back and burn</h2></div>
+      <p class="say">Enter dollars. They are turned into ETH at the Ink price. One transaction from your wallet buys the coin in its Violet pool and delivers every coin bought straight to 0x…dEaD, so nothing bought reaches your wallet. If the price moves more than 5% before it lands, it cancels and only gas is spent.</p>
+      <div class="chips" data-for="bb" role="group" aria-label="Amount in dollars"><button type="button" data-usd="5">$5</button><button type="button" data-usd="10">$10</button><button type="button" data-usd="25">$25</button><button type="button" data-usd="50">$50</button><button type="button" data-usd="100">$100</button></div>
+      <form id="bbForm" class="row" autocomplete="off"><label for="bbUsd" class="sr">Amount in dollars</label><input id="bbUsd" inputmode="decimal" placeholder="Dollars, for example 15" autocomplete="off"><button class="btn" id="bbCheck">Check the price</button></form>
+      <dl class="quote" id="bbQuote" hidden></dl>
+      <div class="go"><button class="btn primary" id="bbBtn" type="button" disabled>Buy and burn</button></div>
+      <p class="msg" id="bbMsg" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="h3c">
+      <div class="hd"><h2 id="h3c"><i>3</i>Dev buy</h2></div>
+      <p class="say">The same buy, but the coins arrive in the owner wallet. It is recorded and listed on the site as a dev buy, with the transaction, so holders can see what the team holds and when it bought. It pays the same 1% fee and the same opening tax as anyone else.</p>
+      <div class="chips" data-for="dv" role="group" aria-label="Amount in dollars"><button type="button" data-usd="5">$5</button><button type="button" data-usd="10">$10</button><button type="button" data-usd="25">$25</button><button type="button" data-usd="50">$50</button><button type="button" data-usd="100">$100</button></div>
+      <form id="dvForm" class="row" autocomplete="off"><label for="dvUsd" class="sr">Amount in dollars</label><input id="dvUsd" inputmode="decimal" placeholder="Dollars, for example 15" autocomplete="off"><button class="btn" id="dvCheck">Check the price</button></form>
+      <dl class="quote" id="dvQuote" hidden></dl>
+      <div class="go"><button class="btn primary" id="dvBtn" type="button" disabled>Buy to this wallet</button></div>
+      <p class="msg" id="dvMsg" role="status"></p>
+    </section>
+
+    <section class="card wide" aria-labelledby="h4c">
+      <div class="hd"><h2 id="h4c"><i>4</i>Dev burn</h2></div>
+      <p class="say">Sends coins from this wallet to 0x…dEaD with one transfer. Leave the amount empty to burn everything this wallet holds. This cannot be undone.</p>
+      <form id="burnForm" class="row" autocomplete="off"><label for="burnAmt" class="sr">Coins to burn</label><input id="burnAmt" inputmode="decimal" placeholder="Coins to burn, empty for all" autocomplete="off"><button class="btn" id="burnCheck">Check balance</button></form>
+      <p class="fine" id="burnBal"></p>
+      <dl class="quote" id="burnQuote" hidden></dl>
+      <div class="go"><button class="btn hot" id="burnBtn" type="button" disabled>Burn</button></div>
+      <p class="msg" id="burnMsg" role="status"></p>
+    </section>
+
+    <section class="card wide" aria-labelledby="h5c">
+      <div class="hd"><h2 id="h5c">Recorded on the site</h2><button class="btn sm" id="refresh" type="button">Refresh</button></div>
+      <p class="say">This is the list the home page shows. Each line was read from the transaction's receipt.</p>
+      <div class="tablewrap"><table><thead><tr><th>When</th><th>What</th><th class="num">Coins</th><th class="num">Paid</th><th class="num">Transaction</th></tr></thead><tbody id="hist"></tbody></table></div>
+      <p class="fine" id="noHist">Nothing recorded yet.</p>
+      <details><summary>Record something sent from another app</summary>
+        <p class="say">Paste the transaction hash. It is counted only if the owner wallet sent it. Coins that reached 0x…dEaD are recorded as a burn, coins that reached the owner wallet as a dev buy.</p>
+        <form id="recForm" class="row" autocomplete="off"><label for="recHash" class="sr">Transaction hash</label><input id="recHash" placeholder="0x… transaction hash" spellcheck="false" autocomplete="off"><button class="btn" id="recBtn">Record</button></form>
+        <p class="msg" id="recMsg" role="status"></p>
+      </details>
+      <details><summary>Activity log</summary><ul class="log" id="log"></ul></details>
+    </section>
+  </div>
+</div>
+</main>
+<script src="__OWNER__/owner.js"></script>
+</body>
+</html>
